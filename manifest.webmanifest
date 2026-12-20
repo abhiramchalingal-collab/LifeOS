@@ -1,0 +1,13 @@
+{
+  "name": "LifeOS — Personal Productivity Dashboard",
+  "short_name": "LifeOS",
+  "description": "A calm, focused workspace for tasks, habits, focus sessions and expense tracking.",
+  "start_url": "/LifeOS/",
+  "scope": "/LifeOS/",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#f5f6f8",
+  "icons": [
+    { "src": "/LifeOS/lifeos-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
