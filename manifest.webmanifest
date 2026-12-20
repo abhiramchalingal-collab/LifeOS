@@ -1,13 +1,32 @@
 {
-  "name": "LifeOS — Personal Productivity Dashboard",
+  "id": "/LifeOS/",
+  "name": "LifeOS \u2014 Personal Productivity Dashboard",
   "short_name": "LifeOS",
   "description": "A calm, focused workspace for tasks, habits, focus sessions and expense tracking.",
   "start_url": "/LifeOS/",
   "scope": "/LifeOS/",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#f5f6f8",
-  "theme_color": "#f5f6f8",
+  "theme_color": "#6554d9",
   "icons": [
-    { "src": "/LifeOS/lifeos-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    {
+      "src": "/LifeOS/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/LifeOS/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/LifeOS/lifeos-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
   ]
 }
