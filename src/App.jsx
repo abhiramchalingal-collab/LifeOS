@@ -104,7 +104,7 @@ function App() {
       <div className="sidebar-bottom">
         <div className="upgrade-card"><div className="upgrade-icon"><Zap size={17}/></div><strong>Make space for what matters.</strong><p>Your day, with a little more intention.</p><button onClick={() => setToast("You're already on your LifeOS journey!")}>Explore tips <ArrowUpRight size={14}/></button></div>
         <button className={`nav-item ${activeNav === "Settings" ? "active" : "muted"}`} onClick={() => setActiveNav("Settings")}><Settings2 size={18}/>Settings</button>
-        <div className="profile"><div className="avatar">A</div><div><strong>Alex Morgan</strong><small>Personal workspace</small></div><MoreHorizontal size={18} className="profile-more"/></div>
+        <div className="profile"><div className="avatar">A</div><div><strong>Abhiram</strong><small>Personal workspace</small></div><MoreHorizontal size={18} className="profile-more"/></div>
       </div>
     </aside>
 
@@ -116,7 +116,7 @@ function App() {
 
       <div className="page">
         <section className="welcome-row">
-          <div><div className="eyebrow"><span className="live-dot"/> YOUR PERSONAL COMMAND CENTRE</div><h1>{activeNav === "Overview" ? "Good morning, Alex" : activeNav}<span className="wave">✦</span></h1><p className="subheading">{activeNav === "Overview" ? "A fresh day is a fresh opportunity. Make it count." : "A little progress each day adds up to remarkable results."}</p></div>
+          <div><div className="eyebrow"><span className="live-dot"/> YOUR PERSONAL COMMAND CENTRE</div><h1>{activeNav === "Overview" ? "Good morning, Abhiram" : activeNav}<span className="wave">✦</span></h1><p className="subheading">{activeNav === "Overview" ? "A fresh day is a fresh opportunity. Make it count." : "A little progress each day adds up to remarkable results."}</p></div>
           <div className="date-pill"><CalendarDays size={16}/>{todayLabel}</div>
         </section>
 
